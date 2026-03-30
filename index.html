@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Essentials 8.0 - Quick Reference Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 4px solid #667eea;
+            padding-bottom: 20px;
+        }
+        
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #764ba2;
+            font-size: 1.3em;
+            font-style: italic;
+        }
+        
+        .toc {
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .toc h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+        
+        .toc ul {
+            list-style: none;
+            columns: 3;
+            gap: 20px;
+        }
+        
+        .toc li {
+            padding: 5px 0;
+        }
+        
+        .toc a {
+            color: #764ba2;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .toc a:hover {
+            text-decoration: underline;
+        }
+        
+        .chapter {
+            page-break-before: always;
+            margin: 40px 0;
+            padding: 20px;
+            border-left: 5px solid #667eea;
+            background: #fafafa;
+        }
+        
+        .chapter h1 {
+            color: #667eea;
+            font-size: 2em;
+            margin: 20px 0 15px 0;
+        }
+        
+        .chapter h2 {
+            color: #764ba2;
+            font-size: 1.4em;
+            margin: 20px 0 10px 0;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 8px;
+        }
+        
+        .chapter h3 {
+            color: #555;
+            font-size: 1.1em;
+            margin: 15px 0 10px 0;
+        }
+        
+        .section {
+            margin: 15px 0;
+            padding: 15px;
+            background: white;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+        
+        ul, ol {
+            margin: 10px 0 10px 20px;
+        }
+        
+        li {
+            margin: 5px 0;
+        }
+        
+        .definition {
+            display: inline-block;
+            background: #e8f4f8;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-weight: bold;
+            color: #667eea;
+        }
+        
+        .important {
+            background: #fff3cd;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+        
+        .important strong {
+            color: #856404;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 0.95em;
+        }
+        
+        table th {
+            background: #667eea;
+            color: white;
+            padding: 10px;
+            text-align: left;
+        }
+        
+        table td {
+            padding: 8px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        table tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+        
+        .summary-box {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        
+        .quick-ref {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin: 15px 0;
+        }
+        
+        .quick-ref-item {
+            background: white;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        
+        .quick-ref-item strong {
+            color: #667eea;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #667eea;
+            color: #666;
+            font-size: 0.9em;
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            h1 {
+                font-size: 1.8em;
+            }
+            .toc ul {
+                columns: 1;
+            }
+            .quick-ref {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>IT Essentials 8.0</h1>
+            <p class="subtitle">Complete Quick Reference Guide (Chapters 1-6)</p>
+        </header>
+
+        <div class="toc">
+            <h2>📚 Quick Navigation</h2>
+            <ul>
+                <li><a href="#ch1">Chapter 1: Hardware</a></li>
+                <li><a href="#ch2">Chapter 2: Assembly</a></li>
+                <li><a href="#ch3">Chapter 3: Advanced Hardware</a></li>
+                <li><a href="#ch4">Chapter 4: Maintenance</a></li>
+                <li><a href="#ch5">Chapter 5: Networking</a></li>
+                <li><a href="#ch6">Chapter 6: Applied Networking</a></li>
+            </ul>
+        </div>
+
+        <!-- CHAPTER 1 -->
+        <div class="chapter" id="ch1">
+            <h1>CHAPTER 1: Introduction to Personal Computer Hardware</h1>
+
+            <h2>Safety</h2>
+            <div class="section">
+                <h3>Electrical Safety</h3>
+                <ul>
+                    <li>AC adapters are model-specific—don't mix them</li>
+                    <li>Some components have high voltage (printer power supplies)</li>
+                </ul>
+
+                <h3>ESD (Electrostatic Discharge)</h3>
+                <ul>
+                    <li><strong>What:</strong> Static buildup damaging components</li>
+                    <li><strong>Threshold:</strong> 3,000V to feel it (damages at lower)</li>
+                    <li><strong>Prevention:</strong> Wrist straps, antistatic mats, bags</li>
+                </ul>
+            </div>
+
+            <h2>Motherboards & CPUs</h2>
+            <div class="section">
+                <h3>Form Factors</h3>
+                <div class="quick-ref">
+                    <div class="quick-ref-item"><strong>ATX:</strong> 12" × 9.6" (most common)</div>
+                    <div class="quick-ref-item"><strong>Micro-ATX:</strong> 9.6" × 9.6"</div>
+                    <div class="quick-ref-item"><strong>Mini-ITX:</strong> 6.7" × 6.7"</div>
+                    <div class="quick-ref-item"><strong>ITX:</strong> 8.5" × 7.5"</div>
+                </div>
+
+                <h3>Power Supplies</h3>
+                <ul>
+                    <li><strong>ATX12V:</strong> Most common today</li>
+                    <li><strong>EPS12V:</strong> Servers, high-end desktops</li>
+                    <li><strong>Voltages:</strong> 3.3V, 5V, 12V for different components</li>
+                </ul>
+
+                <h3>CPU Sockets</h3>
+                <ul>
+                    <li><strong>PGA:</strong> Pins on processor (inserted into socket)</li>
+                    <li><strong>LGA:</strong> Pins in socket (processor lands on them)</li>
+                </ul>
+            </div>
+
+            <h2>Memory & Storage</h2>
+            <div class="section">
+                <h3>RAM Types</h3>
+                <p>DRAM, SRAM, SDRAM, DDR, DDR2, DDR3, DDR4, DDR5</p>
+
+                <h3>Storage Media</h3>
+                <table>
+                    <tr>
+                        <th>Type</th>
+                        <th>Speed</th>
+                        <th>Capacity</th>
+                        <th>Notes</th>
+                    </tr>
+                    <tr>
+                        <td>HDD</td>
+                        <td>Slow</td>
+                        <td>GB-TB</td>
+                        <td>Spinning platter</td>
+                    </tr>
+                    <tr>
+                        <td>SSD</td>
+                        <td>Fast</td>
+                        <td>GB-TB</td>
+                        <td>Flash memory, NVMe</td>
+                    </tr>
+                    <tr>
+                        <td>CD</td>
+                        <td>-</td>
+                        <td>700MB</td>
+                        <td>Optical</td>
+                    </tr>
+                    <tr>
+                        <td>DVD</td>
+                        <td>-</td>
+                        <td>4.7GB (SL)</td>
+                        <td>Optical</td>
+                    </tr>
+                    <tr>
+                        <td>BD</td>
+                        <td>-</td>
+                        <td>25GB (SL)</td>
+                        <td>Optical</td>
+                    </tr>
+                </table>
+
+                <h3>Ports & Cables</h3>
+                <ul>
+                    <li><strong>Video:</strong> DVI, HDMI, DisplayPort, Thunderbolt, VGA</li>
+                    <li><strong>I/O:</strong> USB, SATA, PS/2, RJ-45, Audio</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- CHAPTER 2 -->
+        <div class="chapter" id="ch2">
+            <h1>CHAPTER 2: PC Assembly</h1>
+
+            <h2>Safety & Setup</h2>
+            <div class="section">
+                <h3>Pre-Assembly Safety</h3>
+                <ul>
+                    <li>Remove jewelry and watches</li>
+                    <li>Turn off and unplug equipment</li>
+                    <li>Wear safety goggles</li>
+                    <li>Remove clutter, use proper lifting</li>
+                </ul>
+
+                <h3>Case Selection</h3>
+                <ul>
+                    <li>Size must fit motherboard form factor</li>
+                    <li>Adequate ventilation for cooling</li>
+                    <li>PSU wattage matches needs + 25% buffer</li>
+                </ul>
+            </div>
+
+            <h2>Installation Steps</h2>
+            <div class="section">
+                <h3>CPU Installation</h3>
+                <ol>
+                    <li>Orient CPU to socket</li>
+                    <li>Press into socket</li>
+                    <li>Lock in place</li>
+                    <li>Apply thermal paste</li>
+                    <li>Install heatsink</li>
+                </ol>
+
+                <h3>RAM Installation</h3>
+                <ol>
+                    <li>Open slot levers</li>
+                    <li>Orient RAM to slot</li>
+                    <li>Press down firmly</li>
+                </ol>
+
+                <h3>Motherboard Installation</h3>
+                <ol>
+                    <li>Install standoffs in case</li>
+                    <li>Align motherboard and I/O plate</li>
+                    <li>Screw to standoffs</li>
+                </ol>
+            </div>
+
+            <h2>Power Supply Sizing</h2>
+            <div class="important">
+                <strong>Formula:</strong> Total Component Wattage + 25% minimum = Required PSU
+                <br><br>Example: 300W components + 25% = 375W PSU needed
+            </div>
+        </div>
+
+        <!-- CHAPTER 3 -->
+        <div class="chapter" id="ch3">
+            <h1>CHAPTER 3: Advanced Computer Hardware</h1>
+
+            <h2>Boot Process & BIOS</h2>
+            <div class="section">
+                <h3>Boot Sequence</h3>
+                <table>
+                    <tr>
+                        <th>Component</th>
+                        <th>Function</th>
+                    </tr>
+                    <tr>
+                        <td><strong>POST</strong></td>
+                        <td>Hardware check at startup</td>
+                    </tr>
+                    <tr>
+                        <td><strong>BIOS</strong></td>
+                        <td>ROM chip; OS-hardware communication</td>
+                    </tr>
+                    <tr>
+                        <td><strong>CMOS</strong></td>
+                        <td>Stores BIOS settings (battery-backed)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>UEFI</strong></td>
+                        <td>Modern BIOS replacement; Secure Boot</td>
+                    </tr>
+                </table>
+
+                <h3>Security Features</h3>
+                <ul>
+                    <li><strong>Secure Boot:</strong> Only trusted OS boots</li>
+                    <li><strong>TPM:</strong> Stores encryption keys</li>
+                    <li><strong>Password Levels:</strong> Full, limited, view-only access</li>
+                </ul>
+            </div>
+
+            <h2>Electrical Power</h2>
+            <div class="section">
+                <h3>Power Fluctuations</h3>
+                <table>
+                    <tr>
+                        <th>Issue</th>
+                        <th>Problem</th>
+                        <th>Solution</th>
+                    </tr>
+                    <tr>
+                        <td><strong>Surge</strong></td>
+                        <td>Voltage spike</td>
+                        <td>Surge suppressor</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Blackout</strong></td>
+                        <td>No power</td>
+                        <td>UPS battery</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Brownout</strong></td>
+                        <td>Low voltage</td>
+                        <td>UPS bridge</td>
+                    </tr>
+                </table>
+            </div>
+
+            <h2>Advanced Topics</h2>
+            <div class="section">
+                <h3>RAID Levels</h3>
+                <ul>
+                    <li><strong>RAID 0:</strong> Speed only, no redundancy</li>
+                    <li><strong>RAID 1:</strong> Mirroring, safe but slower writes</li>
+                    <li><strong>RAID 5:</strong> Balanced speed + redundancy</li>
+                    <li><strong>RAID 10:</strong> Best reliability, most expensive</li>
+                </ul>
+
+                <h3>Specialized Computers</h3>
+                <ul>
+                    <li><strong>Gaming PC:</strong> High GPU, fast CPU/RAM</li>
+                    <li><strong>Workstation:</strong> Powerful CPU/GPU, RAID storage</li>
+                    <li><strong>Server:</strong> Multiple CPUs, redundant power</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- CHAPTER 4 -->
+        <div class="chapter" id="ch4">
+            <h1>CHAPTER 4: Preventive Maintenance & Troubleshooting</h1>
+
+            <h2>Preventive Maintenance</h2>
+            <div class="section">
+                <h3>Four Areas</h3>
+                <div class="quick-ref">
+                    <div class="quick-ref-item">
+                        <strong>Dust:</strong> Clean filters, fans, internal components
+                    </div>
+                    <div class="quick-ref-item">
+                        <strong>Environment:</strong> 21-24°C, 30-70% humidity
+                    </div>
+                    <div class="quick-ref-item">
+                        <strong>Components:</strong> Inspect heatsink, RAM, cables
+                    </div>
+                    <div class="quick-ref-item">
+                        <strong>Software:</strong> Updates, antivirus, disk cleanup
+                    </div>
+                </div>
+            </div>
+
+            <h2>Six-Step Troubleshooting</h2>
+            <div class="section">
+                <ol>
+                    <li><strong>Identify:</strong> Gather info and symptoms</li>
+                    <li><strong>Theory:</strong> Probable causes (power, cables, BIOS)</li>
+                    <li><strong>Test:</strong> Verify power on, connections, settings</li>
+                    <li><strong>Plan:</strong> Research solutions (FAQ, forums, manuals)</li>
+                    <li><strong>Verify:</strong> Test all functions work correctly</li>
+                    <li><strong>Document:</strong> Record what was done and solved</li>
+                </ol>
+
+                <h3>Common Hardware Problems</h3>
+                <ul>
+                    <li><strong>Storage:</strong> Loose cables, incorrect jumpers</li>
+                    <li><strong>Motherboard:</strong> Bad cables, failed components</li>
+                    <li><strong>Power:</strong> Faulty PSU, inadequate wattage</li>
+                    <li><strong>CPU/Memory:</strong> Poor cooling, incompatibility</li>
+                    <li><strong>Display:</strong> Loose connections, bad drivers</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- CHAPTER 5 -->
+        <div class="chapter" id="ch5">
+            <h1>CHAPTER 5: Networking Concepts</h1>
+
+            <h2>Network Types</h2>
+            <div class="section">
+                <table>
+                    <tr>
+                        <th>Network</th>
+                        <th>Scope</th>
+                        <th>Example</th>
+                    </tr>
+                    <tr>
+                        <td><strong>PAN</strong></td>
+                        <td>Personal</td>
+                        <td>Bluetooth mouse, keyboard</td>
+                    </tr>
+                    <tr>
+                        <td><strong>LAN</strong></td>
+                        <td>Local area</td>
+                        <td>Office with switch</td>
+                    </tr>
+                    <tr>
+                        <td><strong>WAN</strong></td>
+                        <td>Large area</td>
+                        <td>Company branches</td>
+                    </tr>
+                    <tr>
+                        <td><strong>VLAN</strong></td>
+                        <td>Logical grouping</td>
+                        <td>Department-based</td>
+                    </tr>
+                    <tr>
+                        <td><strong>VPN</strong></td>
+                        <td>Secure remote</td>
+                        <td>Work from home</td>
+                    </tr>
+                </table>
+
+                <h3>Internet Connection Types</h3>
+                <ul>
+                    <li><strong>DSL:</strong> Phone lines, always-on</li>
+                    <li><strong>Cable:</strong> Cable TV network (shared)</li>
+                    <li><strong>Fiber:</strong> Highest speed (FTTP to premises)</li>
+                </ul>
+            </div>
+
+            <h2>Protocols & Ports</h2>
+            <div class="section">
+                <h3>TCP vs UDP</h3>
+                <table>
+                    <tr>
+                        <th>Protocol</th>
+                        <th>Connection</th>
+                        <th>Reliability</th>
+                        <th>Uses</th>
+                    </tr>
+                    <tr>
+                        <td><strong>TCP</strong></td>
+                        <td>Yes</td>
+                        <td>Reliable</td>
+                        <td>Web, email, FTP</td>
+                    </tr>
+                    <tr>
+                        <td><strong>UDP</strong></td>
+                        <td>No</td>
+                        <td>Fast</td>
+                        <td>DNS, VoIP, gaming</td>
+                    </tr>
+                </table>
+
+                <h3>Key Ports</h3>
+                <ul>
+                    <li><strong>80:</strong> HTTP (web)</li>
+                    <li><strong>443:</strong> HTTPS (secure web)</li>
+                    <li><strong>25:</strong> SMTP (send email)</li>
+                    <li><strong>110:</strong> POP3 (get email)</li>
+                    <li><strong>53:</strong> DNS (name resolution)</li>
+                    <li><strong>22:</strong> SSH (secure remote)</li>
+                </ul>
+            </div>
+
+            <h2>Network Devices & Cables</h2>
+            <div class="section">
+                <h3>Devices</h3>
+                <ul>
+                    <li><strong>NIC:</strong> Computer-to-network interface</li>
+                    <li><strong>Switch:</strong> Connects devices locally</li>
+                    <li><strong>Router:</strong> Connects networks</li>
+                    <li><strong>Firewall:</strong> Blocks unauthorized access</li>
+                    <li><strong>WAP:</strong> Wireless access point</li>
+                </ul>
+
+                <h3>Cable Standards (UTP)</h3>
+                <ul>
+                    <li><strong>568A/568B:</strong> Wiring standards for RJ-45</li>
+                    <li><strong>Straight-through:</strong> Same standard both ends</li>
+                    <li><strong>Crossover:</strong> Different standards (legacy)</li>
+                    <li><strong>Fiber:</strong> Long distance, high bandwidth</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- CHAPTER 6 -->
+        <div class="chapter" id="ch6">
+            <h1>CHAPTER 6: Applied Networking</h1>
+
+            <h2>Addressing</h2>
+            <div class="section">
+                <h3>MAC Address</h3>
+                <ul>
+                    <li><strong>Format:</strong> 48-bit (00-50-56-BE-D7-87)</li>
+                    <li><strong>Function:</strong> Local network communication</li>
+                    <li><strong>Stays same:</strong> When computer moves networks</li>
+                </ul>
+
+                <h3>IPv4 Address</h3>
+                <ul>
+                    <li><strong>Format:</strong> 32-bit dotted decimal (192.168.1.100)</li>
+                    <li><strong>Function:</strong> Route across networks/internet</li>
+                    <li><strong>Changes:</strong> When computer moves networks</li>
+                    <li><strong>Subnet Mask:</strong> Determines network vs host portion</li>
+                </ul>
+
+                <h3>IPv6 Address</h3>
+                <ul>
+                    <li><strong>Format:</strong> 128-bit hexadecimal</li>
+                    <li><strong>Purpose:</strong> Replace IPv4 (vastly more addresses)</li>
+                    <li><strong>Compression:</strong> Omit leading 0s, use :: for zeros</li>
+                </ul>
+            </div>
+
+            <h2>IP Configuration</h2>
+            <div class="section">
+                <h3>Static IP</h3>
+                <ul>
+                    <li>Manually configured</li>
+                    <li>Used for: Servers, printers, network devices</li>
+                    <li>Requires: IP, subnet mask, gateway, DNS</li>
+                </ul>
+
+                <h3>Dynamic IP (DHCP)</h3>
+                <ul>
+                    <li>Automatically assigned by DHCP server</li>
+                    <li>Used for: Client computers, mobile devices</li>
+                    <li>Lease: Usually 24-48 hours</li>
+                </ul>
+
+                <h3>Configuring Wireless</h3>
+                <ol>
+                    <li>Enable WiFi in BIOS</li>
+                    <li>Identify SSID (network name)</li>
+                    <li>Select security (WPA2/WPA3)</li>
+                    <li>Enter password</li>
+                    <li>Configure IP (DHCP or static)</li>
+                </ol>
+            </div>
+
+            <h2>Network Troubleshooting</h2>
+            <div class="section">
+                <h3>Quick Fixes</h3>
+                <ul>
+                    <li><strong>No internet:</strong> Check IP config, ping gateway</li>
+                    <li><strong>Slow speed:</strong> Check signal, run speed test</li>
+                    <li><strong>Can't connect WiFi:</strong> Check SSID, password, drivers</li>
+                    <li><strong>DNS issues:</strong> Try alternate DNS (8.8.8.8)</li>
+                </ul>
+
+                <h3>Tools</h3>
+                <ul>
+                    <li><strong>ipconfig:</strong> View IP settings</li>
+                    <li><strong>ping:</strong> Test connectivity</li>
+                    <li><strong>tracert:</strong> Route to destination</li>
+                    <li><strong>nslookup:</strong> DNS resolution</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- SUMMARY -->
+        <div class="chapter">
+            <h1>📋 Quick Summary</h1>
+            
+            <h2>Critical Exam Topics</h2>
+            <div class="summary-box">
+                <ol>
+                    <li>ESD safety and prevention</li>
+                    <li>Motherboard compatibility and form factors</li>
+                    <li>CPU socket types and thermal paste</li>
+                    <li>Six-step troubleshooting process</li>
+                    <li>Network types and connection methods</li>
+                    <li>TCP vs UDP and port numbers</li>
+                    <li>MAC vs IP addresses</li>
+                    <li>Static vs Dynamic IP</li>
+                    <li>BIOS/UEFI and Secure Boot</li>
+                    <li>RAID levels and trade-offs</li>
+                </ol>
+            </div>
+
+            <h2>Key Formulas</h2>
+            <div class="summary-box">
+                <ul>
+                    <li><strong>Power:</strong> Watts = Volts × Amps</li>
+                    <li><strong>PSU Sizing:</strong> Total Wattage + 25%</li>
+                    <li><strong>Troubleshooting:</strong> Identify → Theory → Test → Plan → Verify → Document</li>
+                </ul>
+            </div>
+
+            <h2>Study Tips</h2>
+            <div class="summary-box">
+                <ul>
+                    <li>✓ Safety first—ESD and electrical precautions</li>
+                    <li>✓ Check compatibility before assembling</li>
+                    <li>✓ Follow troubleshooting steps methodically</li>
+                    <li>✓ Remember MAC (local) vs IP (remote)</li>
+                    <li>✓ TCP for reliability, UDP for speed</li>
+                    <li>✓ Practice with real scenarios</li>
+                </ul>
+            </div>
+        </div>
+
+        <footer>
+            <p>IT Essentials 8.0 - Quick Reference Guide | All Chapters 1-6 Condensed</p>
+            <p>Generated from official Cisco Networking Academy curriculum</p>
+        </footer>
+    </div>
+</body>
+</html>
